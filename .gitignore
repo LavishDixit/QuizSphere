@@ -1,0 +1,28 @@
+﻿# Java / Gradle
+.gradle/
+**/build/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node
+**/node_modules/
+**/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log
